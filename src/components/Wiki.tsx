@@ -1,4 +1,3 @@
-import React from 'react';
 import { WikiTable } from './WikiTable';
 import { WikiCard } from './WikiCard';
 import { medicationTips } from '../data/medicationTips';

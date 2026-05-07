@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { format } from 'date-fns';
 import { ru } from 'date-fns/locale';
 import type { MedEntry, TimeOfDay } from '../hooks/useSchedule';
@@ -22,7 +22,6 @@ const TIME_LABEL: Record<TimeOfDay, { label: string; icon: string; color: string
 
 export function DayPanel({ date, entries, onAdd, onUpdate, onDelete, onClose }: Props) {
   const [showForm, setShowForm] = useState(false);
-  const [editingId, setEditingId] = useState<string | null>(null);
 
   const dateLabel = format(date, 'd MMMM yyyy', { locale: ru });
   const dayOfWeek = format(date, 'EEEE', { locale: ru });

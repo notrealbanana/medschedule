@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import type { MedEntry, TimeOfDay } from '../hooks/useSchedule';
 import { useMedKeyword } from '../hooks/useMedKeyword';
 import { SmartTipPanel } from './SmartTipPanel';

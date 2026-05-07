@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import {
   startOfMonth,
   endOfMonth,
@@ -96,7 +96,6 @@ export function Calendar({ schedule, onAdd, onUpdate, onDelete }: Props) {
             const selected = selectedDate ? isSameDay(day, selectedDate) : false;
             const today = isToday(day);
             const allTaken = info.total > 0 && info.taken === info.total;
-            const someTaken = info.taken > 0 && info.taken < info.total;
 
             return (
               <button
